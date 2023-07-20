@@ -1,4 +1,4 @@
-Below lists a rough draft of the project plan.
+# Below lists a rough draft of the project plan.
 > Please note that the below work plan is a rough estimation and the actual time required for each phase may vary depending on the complexity of the project, team capabilities, and any unforeseen challenges that may arise during development. It's crucial to regularly review and update the project plan as needed throughout the development process.
 
 Phase 1: Project Initiation (7/19/2023 - 7/21/2023)
