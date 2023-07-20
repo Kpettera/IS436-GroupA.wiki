@@ -29,12 +29,12 @@ Phase 5: Backend Development (8/4/2023 - 8/8/2023)
 > * Implement user authentication and authorization features.
 > * Develop the logic for adding and managing products in the virtual pantry.
 
-Phase 6: AI Product Recognition (8/8/2023 - 8/10/2023)
+Phase 6: AI Product Recognition (8/8/2023 - 8/11/2023)
 > * Research and choose the appropriate AI model for product recognition.
 > * Train and fine-tune the AI model using a dataset of food products.
 > * Integrate the AI model with the app for product scanning.
 
-Phase 7: Nutrition Calculator (8/10/2023 - 8/14/2023)
+Phase 7: Nutrition Calculator (8/11/2023 - 8/14/2023)
 > * Implement the logic for calculating nutrition based on user input or scanned products.
 > * Set up algorithms to recommend serving sizes based on nutritional needs.
 
