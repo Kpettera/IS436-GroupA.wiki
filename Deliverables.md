@@ -1,2 +1,4 @@
 # Deliverable 1 Doc:
 https://docs.google.com/document/d/1XomgPXcin5H5IVhbE0C6Jqh8ffD6eZAJB7STereLTpo/edit
+# Deliverable 2 Doc:
+https://docs.google.com/document/d/1xQqQW69Gskj0z0cN8fjBaue2n4552XpnD5-0F-uHR-s/edit
