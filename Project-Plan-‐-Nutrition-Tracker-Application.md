@@ -10,12 +10,12 @@ Phase 1: Project Initiation (7/19/2023 - 7/21/2023)
 > * Set up communication channels for collaboration.
 > * Create a project repository for code and documentation.
 
-Phase 2: Requirement Gathering (7/22/2023 - 7/27/2023)
+Phase 2: Requirement Gathering (7/22/2023 - 7/28/2023)
 > * Conduct user interviews and surveys to gather requirements.
 > * Define the app's features and functionalities.
 > * Create user stories and use cases.
 
-Phase 3: Database Design and Setup (7/27/2023 - 7/30/2023)
+Phase 3: Process Modeling (7/28/2023 - 8/3/2023)
 > * Design the database schema for storing user data, products, and nutrition information.
 > * Set up the database server and connect it to the application.
 
